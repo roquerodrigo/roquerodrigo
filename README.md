@@ -4,7 +4,7 @@ Software engineer from São Paulo. I build open source software that lets you co
 
 Many devices only work through a closed app. I reverse-engineer how they communicate, write a typed and tested SDK for that protocol, and then build a Home Assistant integration on top of it, so anyone can install it through HACS.
 
-[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/roquerodrigo) [![Website](https://img.shields.io/badge/rodrigoroque.dev-0969da?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.rodrigoroque.dev)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/roquerodrigo) [![Website](https://img.shields.io/badge/rodrigoroque.dev-0969da?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.rodrigoroque.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roque-rodrigo)
 
 ## 🏠 Home Assistant integrations
 
